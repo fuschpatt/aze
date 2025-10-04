@@ -1,0 +1,14 @@
+{
+  "name": "crypto-web",
+  "version": "1.0.0",
+  "description": "Crypto data fetcher for Binance and Bitget with Node.js, PHP, and frontend integration.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
